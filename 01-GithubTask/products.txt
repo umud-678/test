@@ -1,0 +1,5 @@
+1) Toyota Corolla – Təxmini başlanğıc qiymət: 23,000 – 24,000 USD
+2) Honda Civic – Təxmini başlanğıc qiymət: 24,000 – 26,000 USD
+3) Hyundai Elantra – Təxmini başlanğıc qiymət: 23,000 – 25,000 USD
+4) BMW 3 Series – Təxmini başlanğıc qiymət: 45,000 – 47,000 USD
+5) Tesla Model 3 – Təxmini başlanğıc qiymət: 42,000 – 45,000 USD
