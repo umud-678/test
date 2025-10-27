@@ -1,0 +1,106 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form>
+      <div>
+        <br />
+        <label for="Name">Name</label>
+        <input
+          type="text"
+          name="Name"
+          id="Name"
+          required
+          minlength="2"
+          maxlength="5"
+          placeholder="Umud"
+        />
+      </div>
+
+      <br />
+      <div>
+        <label for="Number">FavNumber</label>
+        <input
+          type="Number"
+          name="Number"
+          id="Number"
+          required
+          max="30"
+          min="6"
+          placeholder="678"
+        />
+      </div>
+
+      <br />
+      <div>
+        <label for="email">Email</label>
+        <input
+          type="email"
+          name="email"
+          id="email"
+          placeholder="umud678@gmail.com"
+        />
+      </div>
+
+      <br />
+      <div>
+        <!-- <label for="password">Pasword</label>
+        <input type="password" name="Number" id="pasword" /> -->
+
+        <label for="pw">Pasword</label>
+        <input type="password" name="Number" id="pw" />
+      </div>
+
+      <br />
+      <div>
+        <label>Gender</label><br /><br />
+        <input type="radio" name="Gender" id="Female" />
+        <label for="Female">Female</label>
+        &nbsp;
+        <input type="radio" name="Gender" id="Male" />
+        <label for="Male">Male</label>
+      </div>
+
+      <br />
+      <div>
+        <label for="country">Country</label>
+        <select name="country" id="country">
+          <option value="Aze">Azerbaijan</option>
+          <option value="Rus">Russia</option>
+          <option value="Tur">Turkey</option>
+        </select>
+      </div>
+
+      <br />
+      <div>
+        <label for="message">Message</label><br />
+        <textarea
+          name="message"
+          id="message"
+          placeholder="Enter your message here..."
+          rows="4"
+          cols="50"
+        ></textarea>
+      </div>
+      <label for="">Sebcribde to newsletter: </label>
+      <label for=""></label>
+      <input type="checkbox" />
+      <br />
+      <br /><br />
+      Upload file: <input type="file" multiple /> <br /><br />
+      <div>
+        Brithdate: <input type="date" /> <br /><br />
+        Faforite Color: <input type="color" /> <br /><br />
+        <label for="Personal">Personal Website</label>
+        <input type="Personal" name="Personal" id="Personal" />
+        <br /><br />
+
+        <button type="submit">Submit</button>
+        <button type="Reset">Reset</button>
+      </div>
+    </form>
+  </body>
+</html>
