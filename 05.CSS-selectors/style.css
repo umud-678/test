@@ -1,0 +1,45 @@
+.container p.text:nth-of-type(2) {
+    color: blue;
+}
+
+#menu .item.item.active {
+    color: red;
+}
+
+section .card:first-of-type h3 {
+    color: blueviolet;
+    font-weight: bold;
+}
+
+.wrapper .content span.highlight {
+    color: green;
+}
+
+nav ul li:nth-of-type(2) a {
+    color: brown;
+}
+
+tbody tr:nth-of-type(2) td:nth-of-type(2) {
+    color: blue
+}
+
+div span:last-of-type {
+    color: violet;
+}
+
+.parent .child:last-of-type span:last-of-type {
+    color: white;
+}
+
+*/
+/* .parent .child:last-of-type span:last-of-type {
+    color: blue;
+ } */
+/* 
+ ol li:nth-of-type(odd) {
+    background-color: lightgreen;
+  }
+
+  .outer .inner p:nth-of-type(2) {
+    color:violet;
+  } 
