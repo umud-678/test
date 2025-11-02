@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: #e8e8e8;
+}
+
+header {
+    background: linear-gradient(135deg, #4a9fd8 0%, #5fb3e8 100%);
+    padding: 40px 50px;
+    color: white;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 1.2em;
+    opacity: 0.95;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 50px;
+}
+
+.testimonial {
+    background: linear-gradient(135deg, #5ecc7b 0%, #7ce89a 100%);
+    color: #333;
+    padding: 40px 50px;
+    border-radius: 8px;
+    margin: 0 auto 40px;
+    max-width: 800px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    line-height: 1.8;
+}
+
+.testimonial p {
+    margin-bottom: 30px;
+    font-size: 1.05em;
+}
+
+.author {
+    text-align: right;
+    font-style: italic;
+    color: #444;
+}
+
+.cta-button {
+    background: linear-gradient(135deg, #e85e5e 0%, #f07a7a 100%);
+    color: white;
+    padding: 25px 50px;
+    border-radius: 8px;
+    text-align: center;
+    max-width: 400px;
+    margin: 0 auto;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.cta-button p {
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.cta-button a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.info-section {
+    background: linear-gradient(135deg, #3d4f5f 0%, #4a5d6f 100%);
+    color: white;
+    padding: 60px 50px;
+    margin-top: 60px;
+}
+
+.info-section h2 {
+    font-size: 2em;
+    margin-bottom: 30px;
+}
+
+.info-section p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 1.05em;
+    color: #e8e8e8;
+}
+
+footer {
+    background: #2a3744;
+    color: #5fb3e8;
+    padding: 30px 50px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #5fb3e8;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #7ce89a;
+}
+
+.footer-links span {
+    color: #5fb3e8;
+}

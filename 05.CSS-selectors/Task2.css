@@ -1,39 +1,103 @@
-.yellow {
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #fff;
+}
+
+h1 {
+    font-size: 2em;
+    margin-bottom: 0%;
+    font-weight: bold;
+}
+
+.menu {
+    list-style-type: disc;
+    margin-left: 40px;
+    margin-bottom: 0;
+    padding: 5px 0;
+}
+
+.menu li {
+    margin: 3px 0;
+    font-size: 0.95em;
+}
+
+
+*.section-title {
+    margin-left: 0%;
+}
+
+
+.menu.highlight {
     background-color: yellow;
-
+    padding: 8px 0;
+    margin-left: 0;
+    padding-left: 40px;
+    margin-bottom: 5px;
 }
 
-.box {
-    border: 3px solid purple;
-
-
+.section-title {
+    color: #CC0066;
+    border-top: 2px solid purple;
+    border-bottom: 2px solid purple;
+    padding: 8px 0;
+    margin: 25px 0 15px 0;
+    font-size: 1.2em;
+    font-weight: bold;
 }
 
-.box {
-    color: red;
+.example {
+    padding: 8px 10px;
+    margin: 0;
+    font-size: 0.95em;
 }
 
-.Blue {
+.blue {
     background-color: blue;
+    color: white;
+    display: inline-block;
+    padding: 5px 10px;
 }
 
 .green {
     background-color: green;
+    color: white;
+    width: 100%;
+    display: block;
 }
 
 .red {
     color: red;
+    background-color: transparent;
 }
 
-#green {
-    background-color: green;
+p {
+    margin: 8px 0;
+    font-size: 0.95em;
 }
 
-.link {
+.links {
+    margin-top: 15px;
+}
+
+.links a {
+    text-decoration: underline;
+    margin-right: 15px;
+    font-size: 0.95em;
+}
+
+.link-blue {
+    color: blue;
+}
+
+.link-yellow {
     background-color: yellow;
-
-}
-
-a {
-    margin-right: 10px;
+    color: black;
+    padding: 2px 4px;
 }
