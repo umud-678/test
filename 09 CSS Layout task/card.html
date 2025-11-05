@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Umud Bank</title>
+    <link rel="stylesheet" href="card.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="credit-card">
+        <div class="mastercard-logo">
+          <div class="logo-circles">
+            <div class="circle circle-red"></div>
+            <div class="circle circle-orange"></div>
+          </div>
+          <div class="mastercard-text">MasterCard</div>
+        </div>
+
+        <div class="card-chip"></div>
+
+        <div class="card-number" id="displayNumber">5423 5768 7686 8657</div>
+
+        <div class="card-details">
+          <div class="card-holder" id="displayName">UMUD HUSEYNOV</div>
+          <div class="card-expiry">
+            <div class="card-expiry-label">MONTH/YEAR</div>
+            <div class="card-expiry-date" id="displayExpiry">12/12</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <p class="form-instruction">Kart melumatlari daxil et</p>
+
+        <form id="cardForm">
+          <div class="form-row">
+            <div class="form-group large">
+              <input
+                type="text"
+                id="cardNumber"
+                placeholder="5423 5768 7686 8657"
+                maxlength="19"
+              />
+            </div>
+            <div class="form-group large">
+              <input type="text" id="cardName" placeholder="Umud Huseynov" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group small">
+              <input
+                type="text"
+                id="cardExpiry"
+                placeholder="12 / 12"
+                maxlength="7"
+              />
+            </div>
+            <div class="form-group small">
+              <input type="text" id="cardCVV" placeholder="121" maxlength="3" />
+            </div>
+            <div class="form-group">
+              <button type="submit" class="submit-btn">Submit</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
